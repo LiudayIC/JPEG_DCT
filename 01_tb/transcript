@@ -1,0 +1,160 @@
+# Compile of tb_dct.sv was successful.
+# Compile of butterfly_unit.sv was successful.
+# Compile of mem0.v was successful.
+# Compile of mem1.v was successful.
+# Compile of mem2.v was successful.
+# Compile of mem3.v was successful.
+# Compile of mem4.v was successful.
+# Compile of mem5.v was successful.
+# Compile of mem6.v was successful.
+# Compile of mem7.v was successful.
+# Compile of mul_diag.sv was successful.
+# Compile of row_dct.sv was successful.
+# Compile of stage1_dct.sv was successful.
+# Compile of stage2_dct.sv was successful.
+# Compile of stage3_dct.sv was successful.
+# Compile of stage4_dct.sv was successful.
+# Compile of stage5_dct.sv was successful.
+# Compile of top_dct_1d.sv was successful.
+# Compile of column_selection.sv was successful.
+# Compile of img_mem_input.v was successful.
+# 20 compiles, 0 failed with no errors.
+vsim -voptargs=+acc work.tb_dct
+# vsim -voptargs="+acc" work.tb_dct 
+# Start time: 00:24:11 on Dec 07,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt4
+# Loading sv_std.std
+# Loading work.tb_dct(fast)
+# Loading work.img_mem_input(fast)
+# Loading work.row_dct(fast)
+# Loading work.top_dct_1d(fast)
+# Loading work.stage1_dct(fast)
+# Loading work.butterfly_unit(fast)
+# Loading work.stage2_dct(fast)
+# Loading work.butterfly_unit(fast__1)
+# Loading work.stage3_dct(fast)
+# Loading work.stage4_dct(fast)
+# Loading work.stage5_dct(fast)
+# Loading work.mem0(fast)
+# Loading work.mem1(fast)
+# Loading work.mem2(fast)
+# Loading work.mem3(fast)
+# Loading work.mem4(fast)
+# Loading work.mem5(fast)
+# Loading work.mem6(fast)
+# Loading work.mem7(fast)
+# Loading work.column_selection(fast)
+# Loading work.top_dct_1d(fast__1)
+# Loading work.stage1_dct(fast__1)
+# Loading work.butterfly_unit(fast__2)
+# Loading work.stage2_dct(fast__1)
+# Loading work.butterfly_unit(fast__3)
+# Loading work.stage3_dct(fast__1)
+# Loading work.stage4_dct(fast__1)
+# Loading work.stage5_dct(fast__1)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (15) does not match connection size (16) for port 'addr'. The port definition is at: D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/img_mem_input.v(7).
+#    Time: 0 ns  Iteration: 0  Instance: /tb_dct/u_img_mem File: D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv Line: 48
+add wave sim:/tb_dct/dut/*
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: Phat  Hostname: DESKTOP-PJDC6B6  ProcessID: 22324
+#           Attempting to use alternate WLF file "./wlft60c3k6".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft60c3k6
+add wave sim:/tb_dct/u_col_sel/*
+add wave sim:/tb_dct/dct_1d_colum/*
+run -all
+# ** Warning: (vsim-PLI-3407) Too many data words read on line 32769 of file "image_blocks_input.mem". (Current address [32768], address range [0:32767])    : D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/img_mem_input.v(25)
+#    Time: 0 ns  Iteration: 0  Instance: /tb_dct/u_img_mem
+# ** Warning: (vsim-PLI-3410) Illegal character '=' in data on line 9 of file "stimulus_signed_hex_1.mem".    : D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv(170)
+#    Time: 0 ns  Iteration: 0  Instance: /tb_dct
+# ** Warning: (vsim-PLI-3410) Illegal character '=' in data on line 9 of file "stimulus_signed_hex_1.mem".    : D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv(170)
+#    Time: 0 ns  Iteration: 0  Instance: /tb_dct
+# ** Note: $finish    : D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv(312)
+#    Time: 2 us  Iteration: 0  Instance: /tb_dct
+# 1
+# Break in Module tb_dct at D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv line 312
+# Compile of tb_dct.sv was successful.
+# Compile of butterfly_unit.sv was successful.
+# Compile of mem0.v was successful.
+# Compile of mem1.v was successful.
+# Compile of mem2.v was successful.
+# Compile of mem3.v was successful.
+# Compile of mem4.v was successful.
+# Compile of mem5.v was successful.
+# Compile of mem6.v was successful.
+# Compile of mem7.v was successful.
+# Compile of mul_diag.sv was successful.
+# Compile of row_dct.sv was successful.
+# Compile of stage1_dct.sv was successful.
+# Compile of stage2_dct.sv was successful.
+# Compile of stage3_dct.sv was successful.
+# Compile of stage4_dct.sv was successful.
+# Compile of stage5_dct.sv was successful.
+# Compile of top_dct_1d.sv was successful.
+# Compile of column_selection.sv was successful.
+# Compile of img_mem_input.v was successful.
+# 20 compiles, 0 failed with no errors.
+vsim -voptargs=+acc work.tb_dct
+# End time: 00:28:08 on Dec 07,2025, Elapsed time: 0:03:57
+# Errors: 0, Warnings: 9
+# vsim -voptargs="+acc" work.tb_dct 
+# Start time: 00:28:08 on Dec 07,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.tb_dct(fast)
+# Loading work.img_mem_input(fast)
+# Loading work.row_dct(fast)
+# Loading work.top_dct_1d(fast)
+# Loading work.stage1_dct(fast)
+# Loading work.butterfly_unit(fast)
+# Loading work.stage2_dct(fast)
+# Loading work.butterfly_unit(fast__1)
+# Loading work.stage3_dct(fast)
+# Loading work.stage4_dct(fast)
+# Loading work.stage5_dct(fast)
+# Loading work.mem0(fast)
+# Loading work.mem1(fast)
+# Loading work.mem2(fast)
+# Loading work.mem3(fast)
+# Loading work.mem4(fast)
+# Loading work.mem5(fast)
+# Loading work.mem6(fast)
+# Loading work.mem7(fast)
+# Loading work.column_selection(fast)
+# Loading work.top_dct_1d(fast__1)
+# Loading work.stage1_dct(fast__1)
+# Loading work.butterfly_unit(fast__2)
+# Loading work.stage2_dct(fast__1)
+# Loading work.butterfly_unit(fast__3)
+# Loading work.stage3_dct(fast__1)
+# Loading work.stage4_dct(fast__1)
+# Loading work.stage5_dct(fast__1)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (15) does not match connection size (16) for port 'addr'. The port definition is at: D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/img_mem_input.v(7).
+#    Time: 0 ns  Iteration: 0  Instance: /tb_dct/u_img_mem File: D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv Line: 48
+add wave sim:/tb_dct/dut/*
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: Phat  Hostname: DESKTOP-PJDC6B6  ProcessID: 22324
+#           Attempting to use alternate WLF file "./wlft06hk7r".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft06hk7r
+add wave sim:/tb_dct/u_col_sel/*
+add wave sim:/tb_dct/dct_1d_colum/*
+run -continue
+# ** Warning: (vsim-PLI-3407) Too many data words read on line 32769 of file "image_blocks_input.mem". (Current address [32768], address range [0:32767])    : D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/img_mem_input.v(25)
+#    Time: 0 ns  Iteration: 0  Instance: /tb_dct/u_img_mem
+# ** Warning: (vsim-PLI-3410) Illegal character '=' in data on line 9 of file "stimulus_signed_hex_1.mem".    : D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv(170)
+#    Time: 0 ns  Iteration: 0  Instance: /tb_dct
+# ** Warning: (vsim-PLI-3410) Illegal character '=' in data on line 9 of file "stimulus_signed_hex_1.mem".    : D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv(170)
+#    Time: 0 ns  Iteration: 0  Instance: /tb_dct
+run -all
+# ** Note: $finish    : D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv(312)
+#    Time: 2 us  Iteration: 0  Instance: /tb_dct
+# 1
+# Break in Module tb_dct at D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv line 312
+# Causality operation skipped due to absence of debug database file
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"

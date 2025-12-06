@@ -1,0 +1,1053 @@
+m255
+K4
+z2
+Z0 !s12c _opt4
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+Z2 !s12c _opt3
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+!s12c _opt2
+R1
+Z3 !s12c _opt1
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+Z4 !s12c _opt
+R1
+R4
+R1
+R4
+R1
+R4
+R1
+!s11f vlog 2023.3 2023.07, Jul 17 2023
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z5 dD:/Workspace/RTL_Design/DSP_FPGA/synth/ref_simulation
+T_opt
+!s110 1760755043
+Vm=@b;BmWQ[3<BZ44lNfQO2
+Z6 04 6 4 work tb_dct fast 0
+=1-749779c28e91-68f2fd63-f-5734
+R1
+Z7 !s12b OEM100
+Z8 !s124 OEM10U10 
+Z9 o-quiet -auto_acc_if_foreign -work work +acc
+Z10 tCvgOpt 0
+n@_opt
+Z11 OL;O;2023.3;77
+R5
+T_opt1
+!s110 1760773394
+Vle^CjenJ5cTJQ8Gz0@kSo1
+R6
+=1-749779c28e91-68f34512-93-3610
+R1
+R7
+R8
+R9
+R10
+n@_opt1
+R11
+R5
+T_opt2
+!s110 1760782575
+V62e_<7?zfJVn;[[aiR_870
+R6
+=1-749779c28e91-68f368ef-212-5a98
+R1
+R7
+R8
+R9
+R10
+n@_opt2
+R11
+R5
+T_opt3
+!s110 1763797517
+V1k1oT:QQZWDEU_29g>@n81
+R6
+=1-749779c28e91-69216a0d-21a-30b8
+R1
+R7
+!s124 OEM10U39 
+R9
+R10
+n@_opt3
+R11
+R5
+T_opt4
+!s110 1765042089
+Vb2K@a^30=j3l_35ZlD?D:2
+R6
+=1-749779c28e91-693467a8-2f5-50c8
+R1
+R7
+!s124 OEM10U40 
+R9
+R10
+n@_opt4
+R11
+vbutterfly_unit
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/butterfly_unit.sv
+Z12 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z13 !s110 1765042083
+!i10b 1
+!s100 3_=<@iF<CaF=kQN[A4@=_3
+IBV0F6R2ZVChYFZkfWnm;90
+S1
+Z14 dD:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb
+w1760716011
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/butterfly_unit.sv
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/butterfly_unit.sv
+!i122 5349
+L0 1 9
+Z15 VDg1SIo80bB@j0V0VzS_@n1
+Z16 OL;L;2023.3;77
+r1
+!s85 0
+31
+Z17 !s108 1765042083.000000
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/butterfly_unit.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/butterfly_unit.sv|
+!i113 0
+Z18 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R10
+vcolumn_selection
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/column_selection.sv
+R12
+Z19 !s110 1765042084
+!i10b 1
+!s100 @T;jW8Qdi]_mWI<ig:dbF0
+I4[9R[A:5=ZN4;EOM7425W0
+S1
+R14
+w1764408790
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/column_selection.sv
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/column_selection.sv
+!i122 5366
+L0 1 53
+R15
+R16
+r1
+!s85 0
+31
+Z20 !s108 1765042084.000000
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/column_selection.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/column_selection.sv|
+!i113 0
+R18
+R10
+vdct
+Z21 2D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/dct_1d.sv
+R12
+DXx4 work 14 dct_1d_sv_unit 0 22 k@B_H1a>gOMN:Ljz>zcaS1
+Z22 !s110 1762617591
+R15
+r1
+!s85 0
+!i10b 1
+!s100 km?3<VhP[0F]^9A=?>UU10
+Ig_:UIQ;OcQ:6oA00dQgON1
+!s105 dct_1d_sv_unit
+S1
+R14
+Z23 w1761033646
+Z24 8D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/dct_1d.sv
+Z25 FD:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/dct_1d.sv
+!i122 328
+L0 2 277
+R16
+31
+Z26 !s108 1762617590.000000
+Z27 !s107 mul.sv|D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/dct_1d.sv|
+Z28 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/dct_1d.sv|
+!i113 0
+R18
+R10
+Xdct_1d_sv_unit
+R21
+R12
+R22
+Vk@B_H1a>gOMN:Ljz>zcaS1
+r1
+!s85 0
+!i10b 1
+!s100 dNbN_VEj<E4WX^e0FGU`A2
+Ik@B_H1a>gOMN:Ljz>zcaS1
+!i103 1
+S1
+R14
+R23
+R24
+R25
+Fmul.sv
+!i122 328
+Z29 L0 3 0
+R16
+31
+R26
+R27
+R28
+!i113 0
+R18
+R10
+vimg_mem_input
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/img_mem_input.v
+!s110 1765042085
+!i10b 1
+!s100 S^VSRhl2bHlYR6fa5G[L=3
+ILYiG_JUF?a5Pj>N1Wifj51
+R14
+w1764479138
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/img_mem_input.v
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/img_mem_input.v
+!i122 5367
+L0 4 29
+R15
+R16
+r1
+!s85 0
+31
+R20
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/img_mem_input.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/img_mem_input.v|
+!i113 0
+Z30 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R10
+vmem0
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem0.v
+R13
+!i10b 1
+!s100 Mo7^7=GCJ]ACPDRB44Ha_0
+IY=>n@mi@QMfooUAA5A7=j0
+R14
+w1762660617
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem0.v
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem0.v
+!i122 5350
+Z31 L0 2 53
+R15
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem0.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem0.v|
+!i113 0
+R30
+R10
+vmem1
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem1.v
+R13
+!i10b 1
+!s100 gbKgED=2XTW1j32?ZM:We3
+IOOTG?22BjFDZfCn]G2EL43
+R14
+w1762660758
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem1.v
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem1.v
+!i122 5351
+R31
+R15
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem1.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem1.v|
+!i113 0
+R30
+R10
+vmem2
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem2.v
+R13
+!i10b 1
+!s100 8nj2YbnR:JUbQz:M4aAI02
+IY4Dk5]QRjg;<EB6G]Z`D_1
+R14
+w1762660757
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem2.v
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem2.v
+!i122 5352
+R31
+R15
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem2.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem2.v|
+!i113 0
+R30
+R10
+vmem3
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem3.v
+R13
+!i10b 1
+!s100 OOEOdJ1EZb]Xz5RKWbW>80
+In2OD=6PkJHm1efaMAoj=O2
+R14
+w1762660778
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem3.v
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem3.v
+!i122 5353
+R31
+R15
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem3.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem3.v|
+!i113 0
+R30
+R10
+vmem4
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem4.v
+R13
+!i10b 1
+!s100 Q1nK]AOiDV`2[Q@bl`QoW2
+ISEKjWUFb0ac>@;flLjC3>3
+R14
+w1762660759
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem4.v
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem4.v
+!i122 5354
+R31
+R15
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem4.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem4.v|
+!i113 0
+R30
+R10
+vmem5
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem5.v
+R13
+!i10b 1
+!s100 0gZ5?czI:D1z[FB<:zkcJ0
+I@TRbQkE>Io=2:d34Xnf_E0
+R14
+w1762660761
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem5.v
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem5.v
+!i122 5355
+R31
+R15
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem5.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem5.v|
+!i113 0
+R30
+R10
+vmem6
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem6.v
+R13
+!i10b 1
+!s100 K:a8^PmQQPoDScf5I^HZU3
+I0JCd0g=@GadSDUGCE3aGh0
+R14
+w1762660762
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem6.v
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem6.v
+!i122 5356
+R31
+R15
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem6.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem6.v|
+!i113 0
+R30
+R10
+vmem7
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem7.v
+R19
+!i10b 1
+!s100 gh>SZZDnCTG5LOeLXOFM70
+IRRTG;R^[FeA7RBDJl28:;1
+R14
+w1762660782
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem7.v
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem7.v
+!i122 5357
+R31
+R15
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem7.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem7.v|
+!i113 0
+R30
+R10
+vmul_diag
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mul_diag.sv
+R12
+R19
+!i10b 1
+!s100 5b>^VFdSV1BXSaiT6OzlL1
+I5kfeNdM83QcK52keQ0Czg2
+S1
+R14
+w1760810665
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mul_diag.sv
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mul_diag.sv
+!i122 5358
+L0 1 28
+R15
+R16
+r1
+!s85 0
+31
+R20
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mul_diag.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mul_diag.sv|
+!i113 0
+R18
+R10
+Xmul_sv_unit
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/mul.sv
+R12
+R22
+VW?VZD[:Rh`nH:P>oaKJXT0
+r1
+!s85 0
+!i10b 1
+!s100 1bDe?E_ASCz^5>Al`Wl>k0
+IW?VZD[:Rh`nH:P>oaKJXT0
+!i103 1
+S1
+R14
+w1760849969
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/mul.sv
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/mul.sv
+!i122 337
+R29
+R16
+31
+!s108 1762617591.000000
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/mul.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/mul.sv|
+!i113 0
+R18
+R10
+vrow_dct
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/row_dct.sv
+R12
+R19
+!i10b 1
+!s100 _m2iJ=Ef<[8><KYlAcJo=0
+IBzkAIHji2c1L=?]kOV8fc1
+S1
+R14
+w1765042072
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/row_dct.sv
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/row_dct.sv
+!i122 5359
+L0 1 217
+R15
+R16
+r1
+!s85 0
+31
+R20
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/row_dct.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/row_dct.sv|
+!i113 0
+R18
+R10
+vstage1_dct
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage1_dct.sv
+R12
+R19
+!i10b 1
+!s100 XZ_8E93zXk@mOW<7^VQnF3
+I13C_OCe1aOE`n=BH9QfZm1
+S1
+R14
+w1762245276
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage1_dct.sv
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage1_dct.sv
+!i122 5360
+L0 1 123
+R15
+R16
+r1
+!s85 0
+31
+R20
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage1_dct.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage1_dct.sv|
+!i113 0
+R18
+R10
+vstage2_dct
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage2_dct.sv
+R12
+R19
+!i10b 1
+!s100 M^4J<[FYiaP>m@I=G`lAd3
+IBJA=20]0YSHzH=b>]:5]V0
+S1
+R14
+w1762246745
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage2_dct.sv
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage2_dct.sv
+!i122 5361
+L0 1 147
+R15
+R16
+r1
+!s85 0
+31
+R20
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage2_dct.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage2_dct.sv|
+!i113 0
+R18
+R10
+vstage3_dct
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage3_dct.sv
+R12
+R19
+!i10b 1
+!s100 f2;:IQFgmzDnTXdji8SS[1
+Ii039H[LcYo@25G]UXNc6^2
+S1
+R14
+w1762246974
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage3_dct.sv
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage3_dct.sv
+!i122 5362
+L0 1 118
+R15
+R16
+r1
+!s85 0
+31
+R20
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage3_dct.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage3_dct.sv|
+!i113 0
+R18
+R10
+vstage4_dct
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage4_dct.sv
+R12
+R19
+!i10b 1
+!s100 4aVWc?12<<_Gflhj@Imo^3
+I;d9T4V[V51QQVL@HLOn[I3
+S1
+R14
+w1762660117
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage4_dct.sv
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage4_dct.sv
+!i122 5363
+L0 1 122
+R15
+R16
+r1
+!s85 0
+31
+R20
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage4_dct.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage4_dct.sv|
+!i113 0
+R18
+R10
+vstage5_dct
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage5_dct.sv
+R12
+R19
+!i10b 1
+!s100 84iCJJ=6Aka6?@ToFm9<Q1
+I9n3AcC:_d]VG]Gmdh:QB@0
+S1
+R14
+w1762660413
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage5_dct.sv
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage5_dct.sv
+!i122 5364
+L0 1 124
+R15
+R16
+r1
+!s85 0
+31
+R20
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage5_dct.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage5_dct.sv|
+!i113 0
+R18
+R10
+vtb_dct
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv
+R12
+R13
+!i10b 1
+!s100 JgIKhbWUQ_o;39]Lcn60>2
+I;biZZbAKeF6adKSlSFIAn0
+S1
+R14
+w1765041608
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv
+!i122 5348
+L0 1 315
+R15
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv|
+!i113 0
+R18
+R10
+vtop_dct_1d
+2D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/top_dct_1d.sv
+R12
+R19
+!i10b 1
+!s100 k8SaSQDKon[jCh=lkcBKB3
+IC<RKGZ<jTbU7YV;C^_EJ61
+S1
+R14
+w1764472611
+8D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/top_dct_1d.sv
+FD:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/top_dct_1d.sv
+!i122 5365
+L0 1 249
+R15
+R16
+r1
+!s85 0
+31
+R20
+!s107 D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/top_dct_1d.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/top_dct_1d.sv|
+!i113 0
+R18
+R10

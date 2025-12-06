@@ -1,0 +1,134 @@
+D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv {1 {vlog -work work -vopt -sv -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/01_tb/tb_dct.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module tb_dct
+
+Top level modules:
+	tb_dct
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage1_dct.sv {1 {vlog -work work -vopt -sv -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage1_dct.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module stage1_dct
+
+Top level modules:
+	stage1_dct
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/butterfly_unit.sv {1 {vlog -work work -vopt -sv -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/butterfly_unit.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module butterfly_unit
+
+Top level modules:
+	butterfly_unit
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/top_dct_1d.sv {1 {vlog -work work -vopt -sv -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/top_dct_1d.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module top_dct_1d
+
+Top level modules:
+	top_dct_1d
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage3_dct.sv {1 {vlog -work work -vopt -sv -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage3_dct.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module stage3_dct
+
+Top level modules:
+	stage3_dct
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mul_diag.sv {1 {vlog -work work -vopt -sv -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mul_diag.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module mul_diag
+
+Top level modules:
+	mul_diag
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage5_dct.sv {1 {vlog -work work -vopt -sv -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage5_dct.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module stage5_dct
+
+Top level modules:
+	stage5_dct
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem0.v {1 {vlog -work work -vopt -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem0.v
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module mem0
+
+Top level modules:
+	mem0
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem1.v {1 {vlog -work work -vopt -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem1.v
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module mem1
+
+Top level modules:
+	mem1
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem2.v {1 {vlog -work work -vopt -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem2.v
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module mem2
+
+Top level modules:
+	mem2
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/img_mem_input.v {1 {vlog -work work -vopt -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/img_mem_input.v
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module img_mem_input
+
+Top level modules:
+	img_mem_input
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem3.v {1 {vlog -work work -vopt -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem3.v
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module mem3
+
+Top level modules:
+	mem3
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage2_dct.sv {1 {vlog -work work -vopt -sv -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage2_dct.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module stage2_dct
+
+Top level modules:
+	stage2_dct
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem4.v {1 {vlog -work work -vopt -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem4.v
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module mem4
+
+Top level modules:
+	mem4
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem5.v {1 {vlog -work work -vopt -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem5.v
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module mem5
+
+Top level modules:
+	mem5
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage4_dct.sv {1 {vlog -work work -vopt -sv -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/stage4_dct.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module stage4_dct
+
+Top level modules:
+	stage4_dct
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem6.v {1 {vlog -work work -vopt -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem6.v
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module mem6
+
+Top level modules:
+	mem6
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem7.v {1 {vlog -work work -vopt -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/mem7.v
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module mem7
+
+Top level modules:
+	mem7
+
+} {} {}} D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/column_selection.sv {1 {vlog -work work -vopt -sv -stats=none D:/Workspace/RTL_Design/Thesis/DCT/hw/00_src/column_selection.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module column_selection
+
+Top level modules:
+	column_selection
+
+} {} {}}

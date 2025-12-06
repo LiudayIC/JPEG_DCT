@@ -1,0 +1,657 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "o_dct_x0[0]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x0[1]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x0[2]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x0[3]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x0[4]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x0[5]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x0[6]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x0[7]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x0[8]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x0[9]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x0[10]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x0[11]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x1[4]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x1[5]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x1[6]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x1[7]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x1[8]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x1[9]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x1[10]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x1[11]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x2[0]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x2[1]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x2[2]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x2[3]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x2[4]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x2[5]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x2[6]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x2[7]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x2[8]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x2[9]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x2[10]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x2[11]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x3[0]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x3[1]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x3[2]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x3[3]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x3[4]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x3[5]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x3[6]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x3[7]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x3[8]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x3[9]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x3[10]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x3[11]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x4[0]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x4[1]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x4[2]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x4[3]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x4[4]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x4[5]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x4[6]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x4[7]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x4[8]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x4[9]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x4[10]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x4[11]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x5[0]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x5[1]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x5[2]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x5[3]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x5[4]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x5[5]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x5[6]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x5[7]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x5[8]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x5[9]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x5[10]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x5[11]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x6[0]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x6[1]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x6[2]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x6[3]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x6[4]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x6[5]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x6[6]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x6[7]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x6[8]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x6[9]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x6[10]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x6[11]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x7[0]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x7[1]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x7[2]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x7[3]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x7[4]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x7[5]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x7[6]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x7[7]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x7[8]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x7[9]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x7[10]",
+					"strict" : false
+				},
+				{
+					"name" : "o_dct_x7[11]",
+					"strict" : false
+				},
+				{
+					"name" : "i_clk",
+					"strict" : false
+				},
+				{
+					"name" : "i_rst_n",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x2[2]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x5[2]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x2[6]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x5[6]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x2[3]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x5[3]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x2[7]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x5[7]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x2[4]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x5[4]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x2[5]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x5[5]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x0[2]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x7[2]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x0[6]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x7[6]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x0[3]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x7[3]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x0[7]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x7[7]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x0[4]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x7[4]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x0[5]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x7[5]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x4[2]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x3[2]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x0[1]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x7[1]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x6[1]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x4[6]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x3[6]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x6[5]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x1[5]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x4[3]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x3[3]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x6[2]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x4[7]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x3[7]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x6[6]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x1[6]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x4[4]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x3[4]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x6[3]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x6[7]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x1[7]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x4[5]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x3[5]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x6[4]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x1[4]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x2[1]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x5[1]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x2[0]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x5[0]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x4[1]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x3[1]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x0[0]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x7[0]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x6[0]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x4[0]",
+					"strict" : false
+				},
+				{
+					"name" : "i_data_x3[0]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

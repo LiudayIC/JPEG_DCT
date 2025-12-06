@@ -1,0 +1,41 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2009.vpi";
+S_000002666b0c2b50 .scope package, "$unit" "$unit" 2 1;
+ .timescale 0 0;
+S_000002666b0c2ce0 .scope module, "butterfly_unit" "butterfly_unit" 3 1;
+ .timescale 0 0;
+    .port_info 0 /INPUT 8 "operand_1";
+    .port_info 1 /INPUT 8 "operand_2";
+    .port_info 2 /OUTPUT 9 "sum";
+    .port_info 3 /OUTPUT 9 "diff";
+P_000002666b0a9210 .param/l "WIDTH" 0 3 2, +C4<00000000000000000000000000001000>;
+v000002666b0aa7f0_0 .net/s *"_ivl_0", 8 0, L_000002666b0ae630;  1 drivers
+v000002666b0c2e70_0 .net/s *"_ivl_2", 8 0, L_000002666b0ae6d0;  1 drivers
+v000002666b0c2f10_0 .net/s *"_ivl_6", 8 0, L_000002666b0ae810;  1 drivers
+v000002666b0ae310_0 .net/s *"_ivl_8", 8 0, L_000002666b0ae8b0;  1 drivers
+v000002666b0ae3b0_0 .net/s "diff", 8 0, L_000002666b0ae950;  1 drivers
+o000002666b0f70c8 .functor BUFZ 8, C4<zzzzzzzz>; HiZ drive
+v000002666b0ae450_0 .net/s "operand_1", 7 0, o000002666b0f70c8;  0 drivers
+o000002666b0f70f8 .functor BUFZ 8, C4<zzzzzzzz>; HiZ drive
+v000002666b0ae4f0_0 .net/s "operand_2", 7 0, o000002666b0f70f8;  0 drivers
+v000002666b0ae590_0 .net/s "sum", 8 0, L_000002666b0ae770;  1 drivers
+L_000002666b0ae630 .extend/s 9, o000002666b0f70c8;
+L_000002666b0ae6d0 .extend/s 9, o000002666b0f70f8;
+L_000002666b0ae770 .arith/sum 9, L_000002666b0ae630, L_000002666b0ae6d0;
+L_000002666b0ae810 .extend/s 9, o000002666b0f70c8;
+L_000002666b0ae8b0 .extend/s 9, o000002666b0f70f8;
+L_000002666b0ae950 .arith/sub 9, L_000002666b0ae810, L_000002666b0ae8b0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "-";
+    ".\00_src\butterfly_unit.sv";
